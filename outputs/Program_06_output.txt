@@ -1,0 +1,4 @@
+Knowledge Base: (P -> Q) AND (Q -> R) AND P
+Query: R
+KB entails query: YES
+Counterexamples: 0

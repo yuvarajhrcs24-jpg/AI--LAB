@@ -1,0 +1,12 @@
+Simulated Annealing - 8 Queens
+Solution:
+. Q . . . . . .
+. . . . . Q . .
+Q . . . . . . .
+. . . . . . Q .
+. . . Q . . . .
+. . . . . . . Q
+. . Q . . . . .
+. . . . Q . . .
+Queen positions (row per column): [2, 0, 6, 4, 7, 1, 3, 5]
+Number of conflicts: 0

@@ -1,0 +1,5 @@
+First expression: ('Knows', 'John', '?x')
+Second expression: ('Knows', '?y', 'Mary')
+Most General Unifier:
+?x = Mary
+?y = John

@@ -1,0 +1,15 @@
+1. 8-Puzzle using Depth First Search
+2. Iterative Deepening Search
+Select program (1/2): Solution found in 2 moves: Right -> Right
+State 0:
+1 2 3
+4 5 6
+0 7 8
+State 1:
+1 2 3
+4 5 6
+7 0 8
+State 2:
+1 2 3
+4 5 6
+7 8 0

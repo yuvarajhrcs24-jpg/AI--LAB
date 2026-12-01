@@ -1,0 +1,5 @@
+A* Search
+Start: S
+Goal: G
+Optimal path: S -> A -> C -> G
+Total path cost: 5

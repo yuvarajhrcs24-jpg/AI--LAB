@@ -1,0 +1,5 @@
+Alpha-Beta Pruning
+Game tree: [[3, 5, 6], [9, 1, 2], [0, -1, 4]]
+Optimal value: 3
+Visited leaf values: [3, 5, 6, 9, 1, 0]
+Pruned leaf subtrees: 3

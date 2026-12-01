@@ -1,0 +1,14 @@
+Query: ('Grandparent', 'Alice', 'Charlie')
+Derived facts:
+('Ancestor', 'Alice', 'Bob')
+('Ancestor', 'Alice', 'Charlie')
+('Ancestor', 'Alice', 'Diana')
+('Ancestor', 'Bob', 'Charlie')
+('Ancestor', 'Bob', 'Diana')
+('Ancestor', 'Charlie', 'Diana')
+('Grandparent', 'Alice', 'Charlie')
+('Grandparent', 'Bob', 'Diana')
+('Parent', 'Alice', 'Bob')
+('Parent', 'Bob', 'Charlie')
+('Parent', 'Charlie', 'Diana')
+Query proved: YES

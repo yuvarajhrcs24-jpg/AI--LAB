@@ -1,0 +1,12 @@
+Hill Climbing - 8 Queens
+Solution:
+. . . Q . . . .
+. . . . . Q . .
+. . . . . . . Q
+. Q . . . . . .
+. . . . . . Q .
+Q . . . . . . .
+. . Q . . . . .
+. . . . Q . . .
+Queen positions (row per column): [5, 3, 6, 0, 7, 1, 4, 2]
+Number of conflicts: 0

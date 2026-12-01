@@ -1,0 +1,8 @@
+1. 8-Puzzle using Depth First Search
+2. Iterative Deepening Search
+Select program (1/2): Searching with depth limit 0
+Searching with depth limit 1
+Searching with depth limit 2
+Searching with depth limit 3
+Path: S -> A -> D -> G
+Depth: 3

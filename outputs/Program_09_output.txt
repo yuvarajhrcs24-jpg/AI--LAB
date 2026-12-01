@@ -1,0 +1,6 @@
+Initial clauses:
+Man(Socrates)
+~Man(?x) OR Mortal(?x)
+~Mortal(Socrates)
+Empty clause derived: YES
+Result: KB entails Mortal(Socrates)

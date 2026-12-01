@@ -1,0 +1,8 @@
+1. Tic-Tac-Toe Game
+2. Vacuum Cleaner Agent
+Select program (1/2): VACUUM CLEANER AGENT
+Location A: SUCK
+Move to location B
+Location B: SUCK
+All rooms are clean.
+Final state: {'A': 'Clean', 'B': 'Clean'}

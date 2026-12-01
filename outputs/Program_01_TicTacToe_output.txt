@@ -1,0 +1,35 @@
+1. Tic-Tac-Toe Game
+2. Vacuum Cleaner Agent
+Select program (1/2): TIC-TAC-TOE (two players)
+Choose a position from 1 to 9:
+ 1 | 2 | 3
+-----------
+ 4 | 5 | 6
+-----------
+ 7 | 8 | 9
+Player X, position (1-9):  X |   |  
+-----------
+   |   |  
+-----------
+   |   |  
+Player O, position (1-9):  X |   |  
+-----------
+ O |   |  
+-----------
+   |   |  
+Player X, position (1-9):  X | X |  
+-----------
+ O |   |  
+-----------
+   |   |  
+Player O, position (1-9):  X | X |  
+-----------
+ O | O |  
+-----------
+   |   |  
+Player X, position (1-9):  X | X | X
+-----------
+ O | O |  
+-----------
+   |   |  
+Player X wins!
